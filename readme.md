@@ -56,7 +56,7 @@ Más información sobre comandos en la guía oficial en [Beckhoff RT-Linux®](ht
         ```
     2.	Descarga del paquete directamente de la web del [repositorio](https://deb.beckhoff.com/debian/pool/main/t/) Debian de Beckhoff.Ej:descarga del paquete TwinCAT TF2000 HMI v14.4.124:
         ```
-        curl -sLo https://deb.beckhoff.com/debian/pool/main/t/tf2000-hmi-server-14.4.124.0_arm64.db
+        curl -sLO https://deb.beckhoff.com/debian/pool/main/t/tf2000-hmi-server/tf2000-hmi-server-14.4.124.0_arm64.deb
         ```
     3.	Instalación del paquete
         ```
